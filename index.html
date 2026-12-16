@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Mini-CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Gestão de Cliente e Venda</h1>
+<h2>Novo Cliente</h2>
+
+<form id="form-cliente">
+    <input type="text" id="nome" placeholder="Nome do Cliente" required>
+    <input type="tel" id="telefone" placeholder="Whatsapp / Telefone" required>
+    <input type="number" id="valor" placeholder="Valor do negócio (R$)" required>
+    <button type="submit">Cadastrar Cliente</button>
+</form>
+
+<hr>
+
+<h2>Clientes Cadastrados</h2>
+<ul id="lista-clientes"></ul>
+
+<hr>
+
+<div class="resumo-box">
+    <h3>Resumo Comercial e Previsão de Recebimento</h3>
+    <p>Total em negociação: <strong>R$ <span id="total-vendas">0.00</span></strong></p>
+    <p>Comissão Total (3.20%): <strong>R$ <span id="total-comissao">0.00</span></strong></p>
+
+    <ul class="lista-parcelas">
+        <li>1° Mês (0,80%): <span>R$ <strong id="mes-1">0.00</strong></span></li>
+        <li>2° Mês (0,65%): <span>R$ <strong id="mes-2">0.00</strong></span></li>
+        <li>3° Mês (0,65%): <span>R$ <strong id="mes-3">0.00</strong></span></li>
+        <li>8° Mês (0,60%): <span>R$ <strong id="mes-8">0.00</strong></span></li>
+        <li>12° Mês (0,50%): <span>R$ <strong id="mes-12">0.00</strong></span></li>
+    </ul>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
