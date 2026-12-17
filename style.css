@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
     color: #333333;
-    max-width: 700px;
+    max-width: 1200px;
     margin: 40px auto;
     padding: 20px;
 }
@@ -96,4 +96,77 @@ ul {
     border-radius: 5px;
     display: flex;
     justify-content: space-between;
+}
+
+#campo-busca {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.kanban-board {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.kanban-coluna {
+    background-color: #d7e5f3;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    min-height: 300px;
+}
+
+.kanban-coluna h3 {
+    margin-top: 0;
+    font-size: 15px;
+    color: #1e293b;
+    border-bottom: 2px solid #cbd5e1;
+    padding-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lista-coluna li {
+    background-color: #ffffff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: grab;
+
+}
+
+.lista-coluna button {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-end;
+}
+
+.lista-coluna button:hover {
+    background-color: #dc2626;
+}
+
+.lista-coluna {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-height: 250px;
+}
+
+.subtotal {
+    font-size: 13px;
+    font-weight: bold;
+    color: #475569;
+    margin: 0 0 12px 0;
 }

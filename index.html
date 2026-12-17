@@ -13,14 +13,47 @@
 <form id="form-cliente">
     <input type="text" id="nome" placeholder="Nome do Cliente" required>
     <input type="tel" id="telefone" placeholder="Whatsapp / Telefone" required>
+    <input type="text" id="bem" placeholder="Tipo de Bem (ex: Carro, Moto, Pesado)" required>
     <input type="number" id="valor" placeholder="Valor do negócio (R$)" required>
+    <select id="status">
+        <option value="Contatado">Contatado</option>
+        <optiom value="Qualificação">Qualificação</option>
+        <option value="Em Negociação">Em Negociação</option>
+        <option value="Venda Concluída">Venda Concluída</option>
+    </select>
+
     <button type="submit">Cadastrar Cliente</button>
 </form>
 
 <hr>
 
 <h2>Clientes Cadastrados</h2>
-<ul id="lista-clientes"></ul>
+<input type="text" id="campo-busca"placeholder="Pesquisar Cliente por Nome ou Bem">
+
+<div class="kanban-board">
+    <div class="kanban-coluna">
+        <h3>Contatado<span id="qtd-contatado">0</span></h3>
+        <p class="subtotal">R$ <span id="val-contatado">0.00</span></p>"  
+        <ul id="col-contatado" class="lista-coluna"></ul>
+    </div>
+
+    <div class="kanban-coluna">
+        <h3>Qualificação<span id="qtd-qualificacao">0</span></h3>
+        <p class="subtotal">R$ <span id="val-qualificacao">0.00</span></p>    
+        <ul id="col-qualificacao" class="lista-coluna"></ul>
+    </div>
+
+    <div class="kanban-coluna">
+        <h3>Em Negociação<span id="qtd-negociacao">0</span></h3>
+        <p class="subtotal">R$ <span id="val-negociacao">0.00</span></p>
+        <ul id="col-negociacao" class="lista-coluna"></ul>
+    </div>
+
+    <div class="kanban-coluna">
+        <h3>Venda Concluída<span id="qtd-venda-concluida">0</span></h3>
+        <p class="subtotal">R$ <span id="val-venda-concluida">0.00</span></p>
+        <ul id="col-venda-concluida" class="lista-coluna"></ul>
+    </div>
 
 <hr>
 
